@@ -1,0 +1,10 @@
+{
+  "name": "JARVIS AI",
+  "description": "An elegant, futuristic AI assistant dashboard in the signature style of JARVIS, complete with voice control, chat, and interactive diagnostics.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
